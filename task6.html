@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <style>
+      * {
+        margin: 0;
+      }
+      .page1 {
+        height: 100vh;
+        background-color: rgba(0, 0, 0, 0.867);
+      }
+      .page2 {
+        height: 100vh;
+        background-color: white;
+      }
+
+      section {
+        display: flex;
+        justify-content: space-around;
+        gap: 40px;
+
+        border: 1px solid rgba(0, 0, 0, 0.225);
+        margin: 5px;
+      }
+
+      h3 {
+        text-align: center;
+      }
+
+      .card {
+        padding: 40px;
+        border-right: 1px solid rgba(0, 0, 0, 0.226);
+
+        width: 30%;
+      }
+      .sub {
+        padding: 10px;
+        text-align: center;
+      }
+      .card a {
+        color: black;
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+        align-items: center;
+        text-decoration: underline;
+      }
+      footer {
+        display: flex;
+        justify-content: space-between;
+        padding: 40px;
+      }
+      .column {
+        text-align: center;
+        margin: 5px;
+      }
+
+      .section {
+        width: 20%;
+      }
+      .section h3 {
+        margin-bottom: 15px;
+      }
+      .icons {
+        text-align: center;
+        padding: 10px;
+        font-size: 20px;
+        border: 1px solid rgba(0, 0, 0, 0.141);
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .apps {
+        display: flex;
+        justify-content: center;
+      }
+      .email_button {
+        background-color: white;
+        margin: 15px;
+        margin-left: 2px;
+        width: 100%;
+        height: 40px;
+      }
+
+      header {
+        height: 20%;
+        display: flex;
+        justify-content: space-around;
+        padding: 20px;
+      }
+      main {
+        width: 100%;
+        color: white;
+        display: flex;
+      }
+      nav {
+        display: flex;
+        justify-content: end;
+        gap: 40px;
+      }
+      a {
+        text-decoration: none;
+        color: white;
+      }
+
+      .title1 {
+        color: white;
+      }
+      .title2 {
+        font-size: 50px;
+      }
+      p {
+        color: gray;
+      }
+
+      h2 {
+        color: white;
+      }
+
+      .number {
+        color: blue;
+        text-decoration: underline;
+      }
+      .left {
+        width: 50%;
+
+        display: flex;
+        justify-content: center;
+      }
+      .container {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+      }
+      .button1 {
+        height: 20%;
+        border-radius: 20px;
+      }
+      .button2 {
+        width: 28%;
+        height: 50px;
+        color: white;
+        background-color: rgba(30, 90, 255, 0.934);
+        border-radius: 25px;
+        border: none;
+      }
+
+      .Details {
+        display: flex;
+        justify-content: space-between;
+      }
+      .right {
+        justify-content: space-between;
+        width: 45%;
+      }
+      input,
+      textarea {
+        background-color: black;
+        border: none;
+        border-bottom: 2px solid rgb(235, 235, 235);
+        height: 60px;
+      }
+      .row1 {
+        display: flex;
+        justify-content: space-between;
+      }
+      .fullname {
+        display: flex;
+        flex-direction: column;
+      }
+      .emailclass {
+        display: flex;
+        flex-direction: column;
+      }
+      .numberclass {
+        display: flex;
+        flex-direction: column;
+      }
+      .Requirement {
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+      }
+      form {
+        width: 70%;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        background-color: black;
+        padding: 25px;
+        border-radius: 5%;
+      }
+      span {
+        color: red;
+      }
+      .black_arrow1 {
+        color: black;
+      }
+      .cloud_blue {
+        color: blue;
+      }
+      h4 {
+        font-size: 20px;
+      }
+      @media (max-width: 1000px) {
+        .page1 {
+          height: auto;
+        }
+        header {
+          text-align: center;
+          flex-direction: column;
+          gap: 20px;
+        }
+        nav {
+          justify-content: center;
+          background-color: green;
+          gap: 20px;
+        }
+        .button1 {
+          background-color: coral;
+        }
+        main {
+          flex-direction: column;
+          text-align: center;
+          align-items: center;
+          gap: 40px;
+          color: chartreuse;
+        }
+        .row1 {
+          flex-direction: column;
+        }
+        section {
+          flex-direction: column;
+          align-items: center;
+          color: white;
+          border: none;
+        }
+        form {
+          width: 90%;
+          
+        }
+        .right {
+          width: 80%;
+          
+        }
+        footer {
+          flex-direction: column;
+          gap: 40px;
+          align-items: center;
+          /* color: crimson; */
+        }
+        h2 {
+          color: darkslateblue;
+        }
+        .number {
+          color: forestgreen;
+        }
+        .card {
+          border-right: none;
+        }
+        .icons {
+          border: none;
+        }
+        .page2 {
+          background-color: black;
+          height: 100%;
+          padding-top: 20px;
+        }
+        .truck {
+          color: white;
+        }
+        .section {
+          color: white;
+        }
+        .btn-primary{
+          background-color: white;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page1">
+      <header>
+        <h1 class="title1">
+          ideenTech
+          <a href=""><i class="cloud_blue fa-solid fa-cloud-rain"></i></a>
+        </h1>
+
+        <nav>
+          <a href="">Home</a>
+          <a href="">Carrer</a>
+          <a href="">About Us</a>
+          <a href="#">Contact</a>
+          <a href="">Portfolio</a>
+        </nav>
+        <button class="button1">
+          Start Project
+          <a href=""><i class="black_arrow1 fa-solid fa-arrow-right"></i></a>
+        </button>
+      </header>
+      <main>
+        <div class="left">
+          <div class="container">
+            <h4>. Contact Us</h4>
+            <h1 class="title2">
+              Let's make your <br />
+              brand brilliant
+            </h1>
+            <p>
+              If you would like to work with us or just want to get in
+              touch,we'd love <br />
+              to hear from you!
+            </p>
+
+            <div class="Details">
+              <div class="container1">
+                <h2>Location</h2>
+                <br />
+                <p>Ernakulam,Kerala,India</p>
+              </div>
+
+              <div class="container2">
+                <h2>Email</h2>
+                <br />
+                <p>info@ideenkrishtech.com</p>
+              </div>
+            </div>
+            <div>
+              <h2 class="number">+91 99619 42022</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="right">
+          <form action="">
+            <div class="row1">
+              <div class="fullname">
+                <label for="">Full Name <span>*</span></label>
+                <input type="text" />
+              </div>
+              <div class="emailclass">
+                <label for="">Email <span>*</span></label>
+                <input type="email" name="" id="" />
+              </div>
+            </div>
+            <div class="numberclass">
+              <label for="">Mobile Number <span>*</span></label>
+              <input type="text" />
+            </div>
+            <div class="Requirement">
+              <label for="">Your Requirement <span>*</span></label>
+              <textarea name="" id=""></textarea>
+            </div>
+            <button class="button2">
+              send
+              <a href=""
+                ><i class="white_arrow2 fa-solid fa-arrow-right"></i
+              ></a>
+            </button>
+          </form>
+        </div>
+      </main>
+    </div>
+
+    <div class="page2">
+      <section>
+        <div class="card">
+          <a href=""><i class="truck fa-solid fa-truck-fast"></i></a>
+          <h3>Fast,Free shipping</h3>
+          <p class="sub">
+            sign up for converse in account <br />
+            and get free shipping on every <br />
+            order
+          </p>
+          <a href="#" class="btn-primary"> Learn More</a>
+        </div>
+        <div class="card">
+          <a href=""><i class="truck fa-solid fa-arrow-rotate-left"></i></a>
+          <h3>Worry-Free Returns</h3>
+          <p class="sub">
+            Not happy? Return your purchase <br />
+            for free within 7 days
+          </p>
+          <a href="#" class="btn-primary">Learn More</a>
+        </div>
+        <div class="card">
+          <div class="apps">
+            <a href=""><i class="truck fa-brands fa-facebook-f"></i></a>
+            <a href=""><i class="truck fa-brands fa-instagram"></i></a>
+            <a href=""
+              ><i class="truck heading_icons fa-brands fa-x-twitter"></i
+            ></a>
+          </div>
+          <h3>Follow Us</h3>
+
+          <p class="sub">
+            Keep up with the latest converse <br />news on our social channels
+          </p>
+        </div>
+      </section>
+      <footer>
+        <div class="section">
+          <h3>Never Miss a Beat</h3>
+          <p class="column">
+            Be the first to hear about product launches, <br />collaborations
+            and more when you sign up for our emails
+          </p>
+
+          <input
+            class="email_button"
+            type="email"
+            placeholder="enter your email address"
+          />
+        </div>
+
+        <div class="section">
+          <h3>find a store</h3>
+          <h3>follow us:</h3>
+          <div class="icons">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+          </div>
+        </div>
+        <div class="section">
+          <h3>Get Help</h3>
+          <p class="column">FAQs</p>
+          <p class="column">Shipping and Delivery</p>
+          <p class="column">Payments</p>
+          <p class="column">Size Guide</p>
+          <p class="column">Student Discount</p>
+          <p class="column">Order Status</p>
+          <p class="column">Returns & Refunds</p>
+          <p class="column">Contact Us</p>
+          <p class="column">Find a Store</p>
+        </div>
+
+        <div class="section">
+          <h3>About Converse</h3>
+          <p class="column">Our Story</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
